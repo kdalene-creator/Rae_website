@@ -1,0 +1,125 @@
+<h2>Homepage Layout</h2>
+<p class="subtitle">Which structure feels right for Rae's landing page?</p>
+
+<div class="cards">
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding: 0; overflow: hidden;">
+      <div style="background: #F9F3EC; padding: 0;">
+        <!-- Nav -->
+        <div style="display:flex; justify-content:space-between; align-items:center; padding: 16px 24px; border-bottom: 1px solid #E5D5C0;">
+          <div style="font-family: Georgia, serif; font-size: 16px; color: #1A1A1A; font-weight: bold;">Rae Cartiae</div>
+          <div style="display:flex; gap:16px; font-size: 11px; color: #8C6239; letter-spacing: 1px; text-transform: uppercase;">
+            <span>Home</span><span>Ebook</span><span>Services</span><span>Contact</span>
+          </div>
+        </div>
+        <!-- Hero: full-width image placeholder -->
+        <div style="background: linear-gradient(135deg, #1A1A1A 0%, #3A2A1A 100%); height: 180px; display:flex; align-items:center; justify-content:center; position: relative;">
+          <div style="text-align:center; color: #F9F3EC; z-index:1;">
+            <div style="font-size: 9px; letter-spacing: 3px; text-transform: uppercase; color: #C8A882; margin-bottom: 8px;">Natural Hair Specialist</div>
+            <div style="font-family: Georgia, serif; font-size: 22px; margin-bottom: 12px;">Embrace Your Crown</div>
+            <div style="background: #8C6239; color: #F9F3EC; padding: 6px 20px; font-size: 10px; letter-spacing: 1px; display: inline-block; text-transform: uppercase;">Shop Now</div>
+          </div>
+          <div style="position:absolute; top:8px; right:12px; font-size:9px; color:#C8A882; opacity:0.7;">← full-screen hero image here</div>
+        </div>
+        <!-- Intro -->
+        <div style="padding: 20px 24px; text-align: center;">
+          <div style="width: 40px; height: 1px; background: #C8A882; margin: 0 auto 12px;"></div>
+          <div style="font-size: 10px; color: #8C6239; max-width: 280px; margin: 0 auto;">Short intro about Rae and her mission with natural 4c hair care</div>
+        </div>
+        <!-- 3-column features -->
+        <div style="display:flex; gap: 12px; padding: 0 24px 20px;">
+          <div style="flex:1; background: #E5D5C0; height: 80px; display:flex; align-items:center; justify-content:center; font-size:9px; color:#1A1A1A;">Ebook</div>
+          <div style="flex:1; background: #E5D5C0; height: 80px; display:flex; align-items:center; justify-content:center; font-size:9px; color:#1A1A1A;">Services</div>
+          <div style="flex:1; background: #E5D5C0; height: 80px; display:flex; align-items:center; justify-content:center; font-size:9px; color:#1A1A1A;">About</div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A — Classic Hero</h3>
+      <p>Full-width hero image with centered text overlay → brief intro → 3-column feature cards linking to subpages. Clean, proven layout like the inspiration site.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding: 0; overflow: hidden;">
+      <div style="background: #F9F3EC; padding: 0;">
+        <!-- Nav -->
+        <div style="display:flex; justify-content:space-between; align-items:center; padding: 16px 24px; border-bottom: 1px solid #E5D5C0;">
+          <div style="font-family: Georgia, serif; font-size: 16px; color: #1A1A1A; font-weight: bold;">Rae Cartiae</div>
+          <div style="display:flex; gap:16px; font-size: 11px; color: #8C6239; letter-spacing: 1px; text-transform: uppercase;">
+            <span>Home</span><span>Ebook</span><span>Services</span><span>Contact</span>
+          </div>
+        </div>
+        <!-- Split hero -->
+        <div style="display:flex; height: 180px;">
+          <div style="flex:1; background: #1A1A1A; display:flex; align-items:center; padding: 20px;">
+            <div>
+              <div style="font-size: 9px; letter-spacing: 3px; text-transform: uppercase; color: #C8A882; margin-bottom: 8px;">Natural Hair Specialist</div>
+              <div style="font-family: Georgia, serif; font-size: 20px; color: #F9F3EC; margin-bottom: 12px;">Embrace<br>Your Crown</div>
+              <div style="background: #8C6239; color: #F9F3EC; padding: 6px 16px; font-size: 10px; letter-spacing: 1px; display: inline-block; text-transform: uppercase;">Explore</div>
+            </div>
+          </div>
+          <div style="flex:1; background: linear-gradient(135deg, #C8A882 0%, #8C6239 100%); display:flex; align-items:center; justify-content:center;">
+            <div style="font-size: 9px; color: #F9F3EC; opacity: 0.8;">← portrait photo here</div>
+          </div>
+        </div>
+        <!-- Scrolling sections hint -->
+        <div style="padding: 16px 24px; text-align:center;">
+          <div style="font-size: 10px; color: #8C6239; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px;">Featured</div>
+          <div style="display:flex; gap: 12px;">
+            <div style="flex:1; background: #E5D5C0; height: 70px; display:flex; align-items:center; justify-content:center; font-size:9px; color:#1A1A1A;">Ebook preview</div>
+            <div style="flex:1; background: #E5D5C0; height: 70px; display:flex; align-items:center; justify-content:center; font-size:9px; color:#1A1A1A;">Top service</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B — Split Hero</h3>
+      <p>Left side: text + CTA. Right side: large portrait photo of Rae. Then scrolling content sections below. More personal, puts Rae front and center.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="c" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding: 0; overflow: hidden;">
+      <div style="background: #F9F3EC; padding: 0;">
+        <!-- Nav overlay style -->
+        <div style="position:relative;">
+          <div style="background: linear-gradient(180deg, #1A1A1A 0%, #2A1A0A 60%, #8C6239 100%); height: 220px; display:flex; flex-direction:column;">
+            <div style="display:flex; justify-content:space-between; align-items:center; padding: 16px 24px;">
+              <div style="font-family: Georgia, serif; font-size: 16px; color: #F9F3EC; font-weight: bold;">Rae Cartiae</div>
+              <div style="display:flex; gap:16px; font-size: 11px; color: #C8A882; letter-spacing: 1px; text-transform: uppercase;">
+                <span>Home</span><span>Ebook</span><span>Services</span><span>Contact</span>
+              </div>
+            </div>
+            <div style="flex:1; display:flex; align-items:center; justify-content:center; text-align:center;">
+              <div>
+                <div style="font-family: Georgia, serif; font-size: 26px; color: #F9F3EC; margin-bottom: 6px; letter-spacing: 1px;">Embrace Your Crown</div>
+                <div style="font-size: 10px; color: #C8A882; letter-spacing: 2px; max-width: 250px; margin: 0 auto 14px;">Expert care for your natural 4c hair journey</div>
+                <div style="display:inline-flex; gap: 8px;">
+                  <div style="background: #C8A882; color: #1A1A1A; padding: 6px 16px; font-size: 10px; letter-spacing: 1px; text-transform: uppercase;">Get the Ebook</div>
+                  <div style="border: 1px solid #C8A882; color: #C8A882; padding: 6px 16px; font-size: 10px; letter-spacing: 1px; text-transform: uppercase;">Services</div>
+                </div>
+              </div>
+            </div>
+            <div style="position:absolute; bottom:8px; right:12px; font-size:8px; color:#C8A882; opacity:0.5;">← full-bleed background image</div>
+          </div>
+        </div>
+        <!-- Alternating sections preview -->
+        <div style="padding: 14px 24px;">
+          <div style="display:flex; gap:12px; align-items:center; margin-bottom: 10px;">
+            <div style="flex:1; background: #E5D5C0; height: 50px; display:flex; align-items:center; justify-content:center; font-size:8px; color:#1A1A1A;">image</div>
+            <div style="flex:1; font-size: 9px; color: #1A1A1A;">About section text...</div>
+          </div>
+          <div style="display:flex; gap:12px; align-items:center;">
+            <div style="flex:1; font-size: 9px; color: #1A1A1A;">Ebook section text...</div>
+            <div style="flex:1; background: #E5D5C0; height: 50px; display:flex; align-items:center; justify-content:center; font-size:8px; color:#1A1A1A;">image</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>C — Immersive Full-bleed</h3>
+      <p>Full-screen hero with nav overlaid on the image. Two CTAs (ebook + services). Then alternating image/text sections as you scroll. Bold, editorial feel.</p>
+    </div>
+  </div>
+</div>

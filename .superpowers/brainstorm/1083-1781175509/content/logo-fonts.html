@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400&family=Cormorant+Garamond:wght@300;400&family=Libre+Baskerville:wght@400&family=Lora:wght@400&family=DM+Serif+Display&family=Cinzel:wght@400&display=swap" rel="stylesheet">
+<style>
+  body { background: #111; color: #ccc; font-family: 'Segoe UI', sans-serif; margin: 0; padding: 40px; }
+  h2 { text-align: center; font-weight: 300; color: #fff; margin-bottom: 8px; }
+  .subtitle { text-align: center; color: #888; font-size: 14px; margin-bottom: 40px; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 900px; margin: 0 auto; }
+  .card { border: 1px solid #333; border-radius: 10px; overflow: hidden; cursor: pointer; transition: border-color 0.2s, box-shadow 0.2s; background: #1a1a1a; }
+  .card:hover { border-color: #4A6741; }
+  .card.selected { border-color: #8AAD7E; box-shadow: 0 0 0 2px rgba(138,173,126,0.3); }
+  .card-preview { padding: 32px 24px; text-align: center; background: #fff; border-bottom: 1px solid #eee; min-height: 100px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .card-preview .tagline { font-size: 11px; color: #8AAD7E; letter-spacing: 3px; text-transform: uppercase; margin-top: 8px; font-family: 'Segoe UI', sans-serif; }
+  .card-body { padding: 16px 20px; }
+  .card-body h3 { margin: 0 0 6px; font-size: 15px; color: #fff; font-weight: 500; }
+  .card-body p { margin: 0; font-size: 13px; color: #999; line-height: 1.5; }
+  .font-name { font-size: 11px; color: #D4A017; letter-spacing: 1px; margin-bottom: 4px; font-family: 'Segoe UI', sans-serif; }
+  .indicator { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: #4A6741; color: #fff; padding: 10px 24px; border-radius: 8px; font-size: 13px; display: none; z-index: 100; }
+  .indicator.show { display: block; }
+</style>
+<script>
+  function toggleSelect(el) {
+    document.querySelectorAll('.card').forEach(c => c.classList.remove('selected'));
+    el.classList.add('selected');
+    const choice = el.dataset.choice;
+    const text = el.querySelector('h3')?.textContent || '';
+    const ind = document.getElementById('indicator');
+    ind.textContent = 'Selected: ' + text;
+    ind.classList.add('show');
+    // Report to server
+    fetch('/event', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({type:'click', choice, text, timestamp: Date.now()})
+    }).catch(() => {});
+  }
+</script>
+</head>
+<body>
+
+<h2>Logo Font for "Rae Cartiae"</h2>
+<p class="subtitle">Each shown on white background as it would appear on the site — click to select</p>
+
+<div class="cards">
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-preview">
+      <div class="font-name">Playfair Display</div>
+      <div style="font-family: 'Playfair Display', serif; font-size: 38px; color: #4A6741; font-weight: 300; letter-spacing: 4px;">Rae Cartiae</div>
+      <div class="tagline">Natural Hair Specialist</div>
+    </div>
+    <div class="card-body">
+      <h3>A — Playfair Display Light</h3>
+      <p>High contrast between thick and thin strokes. Classic editorial elegance. Think luxury magazine covers.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-preview">
+      <div class="font-name">Cormorant Garamond</div>
+      <div style="font-family: 'Cormorant Garamond', serif; font-size: 40px; color: #4A6741; font-weight: 300; letter-spacing: 3px;">Rae Cartiae</div>
+      <div class="tagline">Natural Hair Specialist</div>
+    </div>
+    <div class="card-body">
+      <h3>B — Cormorant Garamond Light</h3>
+      <p>Delicate, refined, very thin strokes. Feels high-fashion and feminine. Extremely elegant at large sizes.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="c" onclick="toggleSelect(this)">
+    <div class="card-preview">
+      <div class="font-name">Libre Baskerville</div>
+      <div style="font-family: 'Libre Baskerville', serif; font-size: 34px; color: #4A6741; font-weight: 400; letter-spacing: 3px;">Rae Cartiae</div>
+      <div class="tagline">Natural Hair Specialist</div>
+    </div>
+    <div class="card-body">
+      <h3>C — Libre Baskerville</h3>
+      <p>Sturdy, confident serif. More grounded and authoritative than the lighter options. Professional and trustworthy.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="d" onclick="toggleSelect(this)">
+    <div class="card-preview">
+      <div class="font-name">Cinzel</div>
+      <div style="font-family: 'Cinzel', serif; font-size: 34px; color: #4A6741; font-weight: 400; letter-spacing: 6px;">Rae Cartiae</div>
+      <div class="tagline">Natural Hair Specialist</div>
+    </div>
+    <div class="card-body">
+      <h3>D — Cinzel</h3>
+      <p>Inspired by Roman inscriptions. All-caps feel even in mixed case. Regal, commanding, premium. Strong brand presence.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="e" onclick="toggleSelect(this)">
+    <div class="card-preview">
+      <div class="font-name">DM Serif Display</div>
+      <div style="font-family: 'DM Serif Display', serif; font-size: 38px; color: #4A6741; font-weight: 400; letter-spacing: 3px;">Rae Cartiae</div>
+      <div class="tagline">Natural Hair Specialist</div>
+    </div>
+    <div class="card-body">
+      <h3>E — DM Serif Display</h3>
+      <p>Modern serif with warmth. Softer curves than traditional serifs. Approachable yet polished — balances elegance with friendliness.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="f" onclick="toggleSelect(this)">
+    <div class="card-preview">
+      <div class="font-name">Lora</div>
+      <div style="font-family: 'Lora', serif; font-size: 38px; color: #4A6741; font-weight: 400; letter-spacing: 4px;">Rae Cartiae</div>
+      <div class="tagline">Natural Hair Specialist</div>
+    </div>
+    <div class="card-body">
+      <h3>F — Lora</h3>
+      <p>Well-balanced calligraphic serif. Reads beautifully at all sizes. Classic without being stiff — warm and inviting.</p>
+    </div>
+  </div>
+</div>
+
+<div id="indicator" class="indicator"></div>
+
+</body>
+</html>

@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@1,400&family=Inter:wght@300;400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white text-brand-black font-sans font-light antialiased;
+  }
+}
+
+/* Snipcart theme overrides to match Sage palette */
+.snipcart-modal__close-icon,
+.snipcart__icon--blue {
+  color: #4A6741 !important;
+}
+
+.snipcart-cart-button,
+.snipcart-cart-button--highlight {
+  background-color: #4A6741 !important;
+}

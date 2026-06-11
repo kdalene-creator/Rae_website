@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@1,400&display=swap" rel="stylesheet">
+<style>
+  body { background: #111; color: #ccc; font-family: 'Segoe UI', sans-serif; margin: 0; padding: 40px; }
+  h2 { text-align: center; font-weight: 300; color: #fff; margin-bottom: 8px; }
+  .subtitle { text-align: center; color: #888; font-size: 14px; margin-bottom: 36px; }
+  .page-section { max-width: 800px; margin: 0 auto 48px; }
+  .page-label { font-size: 11px; color: #D4A017; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 12px; }
+  .mockup { border: 1px solid #333; border-radius: 10px; overflow: hidden; }
+  .mockup-header { background: #1a1a1a; padding: 10px 16px; font-size: 12px; color: #888; border-bottom: 1px solid #333; }
+  .mockup-body { background: #fff; }
+  .page-notes { margin-top: 12px; padding: 12px 16px; background: rgba(74,103,65,0.06); border: 1px solid rgba(74,103,65,0.15); border-radius: 8px; }
+  .page-notes ul { margin: 0; padding-left: 18px; font-size: 13px; color: #999; line-height: 1.8; }
+
+  /* Shared nav for all mockups */
+  .nav-bar { display:flex; justify-content:space-between; align-items:center; padding: 10px 40px; font-size: 10px; color: #999; border-bottom: 1px solid #f0f0f0; }
+  .logo-area { text-align: center; padding: 20px 40px 12px; }
+  .logo-area span { font-family: 'EB Garamond', serif; font-style: italic; font-size: 36px; color: #4A6741; letter-spacing: 3px; }
+  .nav-links { display:flex; justify-content:center; gap: 32px; padding: 0 40px 14px; border-bottom: 1px solid #f0f0f0; }
+  .nav-links span { font-size: 12px; color: #666; }
+  .nav-links span.active { color: #1a1a1a; font-weight: 500; }
+</style>
+</head>
+<body>
+
+<h2>Subpages — Ebook, Services & Contact</h2>
+<p class="subtitle">All three pages shown below with the same header/footer as the homepage</p>
+
+<!-- ==================== EBOOK PAGE ==================== -->
+<div class="page-section">
+  <div class="page-label">Page 1 — Ebook</div>
+  <div class="mockup">
+    <div class="mockup-header">Ebook Page</div>
+    <div class="mockup-body" style="padding:0;">
+
+      <!-- Shared nav -->
+      <div class="nav-bar">
+        <div style="display:flex; gap:14px;"><span>Instagram</span><span>TikTok</span><span>YouTube</span></div>
+        <div style="display:flex; gap:14px;"><span>Log in</span><span>🛒</span></div>
+      </div>
+      <div class="logo-area"><span>Rae Cartiae</span></div>
+      <div class="nav-links">
+        <span>Home</span><span class="active">Ebook</span><span>Services</span><span>About</span><span>Contact</span>
+      </div>
+
+      <!-- Page title -->
+      <div style="text-align:center; padding: 36px 40px 12px;">
+        <div style="font-family: 'EB Garamond', serif; font-style: italic; font-size: 28px; color: #4A6741;">The 4C Hair Bible</div>
+        <div style="font-size: 12px; color: #8AAD7E; margin-top: 6px; letter-spacing: 1px;">Your complete guide to embracing and caring for 4C hair</div>
+      </div>
+
+      <!-- Product layout: image left, details right -->
+      <div style="display:flex; gap: 32px; padding: 24px 40px 36px; align-items: flex-start;">
+        <!-- Ebook cover -->
+        <div style="flex: 1; background: #f2f5f0; height: 280px; display:flex; align-items:center; justify-content:center; min-width: 0;">
+          <div style="font-size: 10px; color: #8AAD7E;">← ebook cover image</div>
+        </div>
+        <!-- Details -->
+        <div style="flex: 1; min-width: 0; padding-top: 8px;">
+          <div style="font-size: 22px; color: #1a1a1a; font-weight: 400; margin-bottom: 8px;">The 4C Hair Bible</div>
+          <div style="font-size: 14px; color: #8AAD7E; margin-bottom: 16px;">Digital Download — PDF</div>
+          <div style="font-size: 24px; color: #1a1a1a; font-weight: 500; margin-bottom: 16px;">$XX.XX <span style="font-size:13px; color:#999; font-weight:300;">USD</span></div>
+
+          <div style="font-size: 13px; color: #666; line-height: 1.8; margin-bottom: 20px;">
+            Everything you need to know about 4C hair care — from daily routines and product selection to protective styling and growth tips. Written by Rae Cartiae from years of experience as a natural hair specialist.
+          </div>
+
+          <div style="font-size: 12px; color: #999; margin-bottom: 16px;">
+            ✓ &nbsp;Daily care routines<br>
+            ✓ &nbsp;Product recommendations<br>
+            ✓ &nbsp;Protective styling guide<br>
+            ✓ &nbsp;Growth & retention tips
+          </div>
+
+          <div style="background: #4A6741; color: #fff; padding: 14px 32px; font-size: 13px; letter-spacing: 1px; text-align:center; cursor:pointer; display: inline-block;">Add to Cart</div>
+        </div>
+      </div>
+
+      <!-- Divider -->
+      <div style="border-top: 1px solid #f0f0f0; margin: 0 40px;"></div>
+
+      <!-- What's inside section -->
+      <div style="padding: 36px 40px; text-align: center;">
+        <div style="font-size: 13px; color: #8AAD7E; letter-spacing: 4px; text-transform: uppercase; margin-bottom: 24px;">What's Inside</div>
+        <div style="display: flex; gap: 24px;">
+          <div style="flex:1; text-align:center;">
+            <div style="background: #f2f5f0; height: 80px; display:flex; align-items:center; justify-content:center; margin-bottom: 10px; font-size:9px; color:#8AAD7E;">icon / image</div>
+            <div style="font-size: 13px; color: #1a1a1a; margin-bottom: 4px;">Daily Routines</div>
+            <div style="font-size: 11px; color: #999;">Step-by-step care guides</div>
+          </div>
+          <div style="flex:1; text-align:center;">
+            <div style="background: #f2f5f0; height: 80px; display:flex; align-items:center; justify-content:center; margin-bottom: 10px; font-size:9px; color:#8AAD7E;">icon / image</div>
+            <div style="font-size: 13px; color: #1a1a1a; margin-bottom: 4px;">Product Guide</div>
+            <div style="font-size: 11px; color: #999;">What works for 4C hair</div>
+          </div>
+          <div style="flex:1; text-align:center;">
+            <div style="background: #f2f5f0; height: 80px; display:flex; align-items:center; justify-content:center; margin-bottom: 10px; font-size:9px; color:#8AAD7E;">icon / image</div>
+            <div style="font-size: 13px; color: #1a1a1a; margin-bottom: 4px;">Styling Tips</div>
+            <div style="font-size: 11px; color: #999;">Protective & everyday styles</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer (compact) -->
+      <div style="border-top: 1px solid #f0f0f0; padding: 20px 40px; text-align: center;">
+        <div style="font-size: 10px; color: #bbb;">© 2026 Rae Cartiae · Privacy Policy</div>
+      </div>
+    </div>
+  </div>
+  <div class="page-notes">
+    <ul>
+      <li>Large ebook cover image on the left, details + Add to Cart on the right</li>
+      <li>Feature highlights ("What's Inside") below with space for icons/images</li>
+      <li>Add to Cart button triggers slide-out cart panel</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ==================== SERVICES PAGE ==================== -->
+<div class="page-section">
+  <div class="page-label">Page 2 — Services</div>
+  <div class="mockup">
+    <div class="mockup-header">Services Page</div>
+    <div class="mockup-body" style="padding:0;">
+
+      <!-- Shared nav -->
+      <div class="nav-bar">
+        <div style="display:flex; gap:14px;"><span>Instagram</span><span>TikTok</span><span>YouTube</span></div>
+        <div style="display:flex; gap:14px;"><span>Log in</span><span>🛒</span></div>
+      </div>
+      <div class="logo-area"><span>Rae Cartiae</span></div>
+      <div class="nav-links">
+        <span>Home</span><span>Ebook</span><span class="active">Services</span><span>About</span><span>Contact</span>
+      </div>
+
+      <!-- Page title -->
+      <div style="text-align:center; padding: 36px 40px 12px;">
+        <div style="font-family: 'EB Garamond', serif; font-style: italic; font-size: 28px; color: #4A6741;">Services</div>
+        <div style="font-size: 12px; color: #8AAD7E; margin-top: 6px; letter-spacing: 1px;">Expert hair care tailored to you</div>
+      </div>
+
+      <!-- Service cards — stacked, alternating image side -->
+      <div style="padding: 24px 40px;">
+
+        <!-- Service 1: image left -->
+        <div style="display:flex; gap: 24px; margin-bottom: 28px; align-items: center;">
+          <div style="flex: 1; background: #f2f5f0; height: 160px; display:flex; align-items:center; justify-content:center;">
+            <div style="font-size: 9px; color: #8AAD7E;">← service image</div>
+          </div>
+          <div style="flex: 1;">
+            <div style="font-size: 16px; color: #1a1a1a; margin-bottom: 6px;">1-on-1 Consultation</div>
+            <div style="font-size: 12px; color: #666; line-height: 1.7; margin-bottom: 10px;">Personalized hair care assessment and custom routine plan. Virtual or in-person sessions available.</div>
+            <div style="font-size: 15px; color: #1a1a1a; margin-bottom: 10px;">$XX.XX <span style="font-size:11px; color:#999;">USD</span></div>
+            <div style="font-size: 11px; color: #4A6741; text-decoration: underline; cursor: pointer;">Add to cart</div>
+          </div>
+        </div>
+
+        <!-- Divider -->
+        <div style="border-top: 1px solid #f0f0f0; margin-bottom: 28px;"></div>
+
+        <!-- Service 2: image right -->
+        <div style="display:flex; gap: 24px; margin-bottom: 28px; align-items: center;">
+          <div style="flex: 1;">
+            <div style="font-size: 16px; color: #1a1a1a; margin-bottom: 6px;">Hair Styling Session</div>
+            <div style="font-size: 12px; color: #666; line-height: 1.7; margin-bottom: 10px;">In-person styling session for protective styles, wash days, and special occasions.</div>
+            <div style="font-size: 15px; color: #1a1a1a; margin-bottom: 10px;">$XX.XX <span style="font-size:11px; color:#999;">USD</span></div>
+            <div style="font-size: 11px; color: #4A6741; text-decoration: underline; cursor: pointer;">Add to cart</div>
+          </div>
+          <div style="flex: 1; background: #f2f5f0; height: 160px; display:flex; align-items:center; justify-content:center;">
+            <div style="font-size: 9px; color: #8AAD7E;">service image →</div>
+          </div>
+        </div>
+
+        <!-- Divider -->
+        <div style="border-top: 1px solid #f0f0f0; margin-bottom: 28px;"></div>
+
+        <!-- Service 3: image left -->
+        <div style="display:flex; gap: 24px; margin-bottom: 28px; align-items: center;">
+          <div style="flex: 1; background: #f2f5f0; height: 160px; display:flex; align-items:center; justify-content:center;">
+            <div style="font-size: 9px; color: #8AAD7E;">← service image</div>
+          </div>
+          <div style="flex: 1;">
+            <div style="font-size: 16px; color: #1a1a1a; margin-bottom: 6px;">Custom Hair Care Plan</div>
+            <div style="font-size: 12px; color: #666; line-height: 1.7; margin-bottom: 10px;">A personalized regimen and product recommendation plan built specifically for your hair type and goals.</div>
+            <div style="font-size: 15px; color: #1a1a1a; margin-bottom: 10px;">$XX.XX <span style="font-size:11px; color:#999;">USD</span></div>
+            <div style="font-size: 11px; color: #4A6741; text-decoration: underline; cursor: pointer;">Add to cart</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div style="border-top: 1px solid #f0f0f0; padding: 20px 40px; text-align: center;">
+        <div style="font-size: 10px; color: #bbb;">© 2026 Rae Cartiae · Privacy Policy</div>
+      </div>
+    </div>
+  </div>
+  <div class="page-notes">
+    <ul>
+      <li>Alternating image/text layout for visual rhythm</li>
+      <li>Each service has description, price, and Add to Cart link</li>
+      <li>Easy to add more services later — just add another row</li>
+      <li>Shares the same cart as the Ebook page</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ==================== CONTACT PAGE ==================== -->
+<div class="page-section">
+  <div class="page-label">Page 3 — Contact</div>
+  <div class="mockup">
+    <div class="mockup-header">Contact Page</div>
+    <div class="mockup-body" style="padding:0;">
+
+      <!-- Shared nav -->
+      <div class="nav-bar">
+        <div style="display:flex; gap:14px;"><span>Instagram</span><span>TikTok</span><span>YouTube</span></div>
+        <div style="display:flex; gap:14px;"><span>Log in</span><span>🛒</span></div>
+      </div>
+      <div class="logo-area"><span>Rae Cartiae</span></div>
+      <div class="nav-links">
+        <span>Home</span><span>Ebook</span><span>Services</span><span>About</span><span class="active">Contact</span>
+      </div>
+
+      <!-- Page title -->
+      <div style="text-align:center; padding: 36px 40px 12px;">
+        <div style="font-family: 'EB Garamond', serif; font-style: italic; font-size: 28px; color: #4A6741;">Get in Touch</div>
+        <div style="font-size: 12px; color: #8AAD7E; margin-top: 6px; letter-spacing: 1px;">Questions, bookings, or just to say hello ♡</div>
+      </div>
+
+      <!-- Contact form -->
+      <div style="max-width: 480px; margin: 0 auto; padding: 24px 40px 40px;">
+        <div style="margin-bottom: 16px;">
+          <div style="font-size: 11px; color: #999; margin-bottom: 6px; letter-spacing: 0.5px;">Name</div>
+          <div style="border: 1px solid #ddd; padding: 10px 14px; font-size: 12px; color: #bbb;">Your name</div>
+        </div>
+        <div style="margin-bottom: 16px;">
+          <div style="font-size: 11px; color: #999; margin-bottom: 6px; letter-spacing: 0.5px;">Email</div>
+          <div style="border: 1px solid #ddd; padding: 10px 14px; font-size: 12px; color: #bbb;">your@email.com</div>
+        </div>
+        <div style="margin-bottom: 16px;">
+          <div style="font-size: 11px; color: #999; margin-bottom: 6px; letter-spacing: 0.5px;">Subject</div>
+          <div style="border: 1px solid #ddd; padding: 10px 14px; font-size: 12px; color: #bbb;">What is this about?</div>
+        </div>
+        <div style="margin-bottom: 20px;">
+          <div style="font-size: 11px; color: #999; margin-bottom: 6px; letter-spacing: 0.5px;">Message</div>
+          <div style="border: 1px solid #ddd; padding: 10px 14px; font-size: 12px; color: #bbb; height: 100px;">Your message...</div>
+        </div>
+        <div style="background: #4A6741; color: #fff; padding: 14px 32px; font-size: 13px; letter-spacing: 1px; text-align:center; cursor:pointer;">Send Message</div>
+      </div>
+
+      <!-- Social links -->
+      <div style="border-top: 1px solid #f0f0f0; padding: 28px 40px; text-align: center;">
+        <div style="font-size: 12px; color: #999; margin-bottom: 12px;">Or find me on social media</div>
+        <div style="display:flex; justify-content:center; gap: 24px;">
+          <span style="font-size: 12px; color: #4A6741; text-decoration: underline;">Instagram</span>
+          <span style="font-size: 12px; color: #4A6741; text-decoration: underline;">TikTok</span>
+          <span style="font-size: 12px; color: #4A6741; text-decoration: underline;">YouTube</span>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div style="border-top: 1px solid #f0f0f0; padding: 20px 40px; text-align: center;">
+        <div style="font-size: 10px; color: #bbb;">© 2026 Rae Cartiae · Privacy Policy</div>
+      </div>
+    </div>
+  </div>
+  <div class="page-notes">
+    <ul>
+      <li>Simple contact form — Name, Email, Subject, Message</li>
+      <li>Social media links below the form as an alternative</li>
+      <li>Form sends email to Rae (no backend database needed)</li>
+    </ul>
+  </div>
+</div>
+
+</body>
+</html>

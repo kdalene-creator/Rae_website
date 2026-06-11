@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,300;1,400&family=Cormorant+Garamond:ital,wght@1,300;1,400&family=Libre+Baskerville:ital,wght@1,400&family=Lora:ital,wght@1,400&family=DM+Serif+Display:ital@1&family=Cinzel:wght@400&family=EB+Garamond:ital,wght@1,400&family=Crimson+Text:ital,wght@1,400&display=swap" rel="stylesheet">
+<style>
+  body { background: #111; color: #ccc; font-family: 'Segoe UI', sans-serif; margin: 0; padding: 40px; }
+  h2 { text-align: center; font-weight: 300; color: #fff; margin-bottom: 8px; }
+  .subtitle { text-align: center; color: #888; font-size: 14px; margin-bottom: 40px; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 900px; margin: 0 auto; }
+  .card { border: 1px solid #333; border-radius: 10px; overflow: hidden; cursor: pointer; transition: border-color 0.2s, box-shadow 0.2s; background: #1a1a1a; }
+  .card:hover { border-color: #4A6741; }
+  .card.selected { border-color: #8AAD7E; box-shadow: 0 0 0 2px rgba(138,173,126,0.3); }
+  .card-preview { padding: 40px 24px; text-align: center; background: #fff; border-bottom: 1px solid #eee; min-height: 80px; display: flex; align-items: center; justify-content: center; }
+  .card-body { padding: 16px 20px; }
+  .card-body h3 { margin: 0 0 6px; font-size: 15px; color: #fff; font-weight: 500; }
+  .card-body p { margin: 0; font-size: 13px; color: #999; line-height: 1.5; }
+  .indicator { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: #4A6741; color: #fff; padding: 10px 24px; border-radius: 8px; font-size: 13px; display: none; z-index: 100; }
+  .indicator.show { display: block; }
+</style>
+<script>
+  function toggleSelect(el) {
+    document.querySelectorAll('.card').forEach(c => c.classList.remove('selected'));
+    el.classList.add('selected');
+    const choice = el.dataset.choice;
+    const text = el.querySelector('h3')?.textContent || '';
+    const ind = document.getElementById('indicator');
+    ind.textContent = 'Selected: ' + text;
+    ind.classList.add('show');
+    fetch('/event', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({type:'click', choice, text, timestamp: Date.now()})
+    }).catch(() => {});
+  }
+</script>
+</head>
+<body>
+
+<h2>Logo Font — Italic Options</h2>
+<p class="subtitle">Elegant italic serifs for "Rae Cartiae"</p>
+
+<div class="cards">
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-preview">
+      <div style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 42px; color: #4A6741; font-weight: 400; letter-spacing: 3px;">Rae Cartiae</div>
+    </div>
+    <div class="card-body">
+      <h3>A — Playfair Display Italic</h3>
+      <p>Dramatic thick-thin contrast in italic. Bold presence, very editorial. The swash on the R and C is striking.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-preview">
+      <div style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 44px; color: #4A6741; font-weight: 300; letter-spacing: 3px;">Rae Cartiae</div>
+    </div>
+    <div class="card-body">
+      <h3>B — Cormorant Garamond Light Italic</h3>
+      <p>Extremely delicate and flowing. High-fashion, almost calligraphic. The thinnest, most refined option.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="c" onclick="toggleSelect(this)">
+    <div class="card-preview">
+      <div style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 44px; color: #4A6741; font-weight: 400; letter-spacing: 3px;">Rae Cartiae</div>
+    </div>
+    <div class="card-body">
+      <h3>C — Cormorant Garamond Regular Italic</h3>
+      <p>Same elegance as B but slightly bolder. Easier to read, still very feminine and refined. Great middle ground.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="d" onclick="toggleSelect(this)">
+    <div class="card-preview">
+      <div style="font-family: 'Lora', serif; font-style: italic; font-size: 40px; color: #4A6741; font-weight: 400; letter-spacing: 4px;">Rae Cartiae</div>
+    </div>
+    <div class="card-body">
+      <h3>D — Lora Italic</h3>
+      <p>Warm calligraphic italic with soft curves. Inviting and approachable while still elegant. Very readable.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="e" onclick="toggleSelect(this)">
+    <div class="card-preview">
+      <div style="font-family: 'EB Garamond', serif; font-style: italic; font-size: 42px; color: #4A6741; font-weight: 400; letter-spacing: 3px;">Rae Cartiae</div>
+    </div>
+    <div class="card-body">
+      <h3>E — EB Garamond Italic</h3>
+      <p>Classic Garamond italic — timeless, bookish elegance. Beautiful letter shapes with a scholarly, premium feel.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="f" onclick="toggleSelect(this)">
+    <div class="card-preview">
+      <div style="font-family: 'Crimson Text', serif; font-style: italic; font-size: 42px; color: #4A6741; font-weight: 400; letter-spacing: 3px;">Rae Cartiae</div>
+    </div>
+    <div class="card-body">
+      <h3>F — Crimson Text Italic</h3>
+      <p>Oldstyle serif italic inspired by classic book typefaces. Understated elegance, very professional and clean.</p>
+    </div>
+  </div>
+</div>
+
+<div id="indicator" class="indicator"></div>
+
+</body>
+</html>
