@@ -1,7 +1,28 @@
+import Image from "next/image";
+import PromoBanner from "@/components/PromoBanner";
+import ProductCard from "@/components/ProductCard";
+import NewsletterSignup from "@/components/NewsletterSignup";
+import { featuredProducts } from "@/lib/products";
+
 export default function HomePage() {
   return (
-    <main className="flex items-center justify-center min-h-screen">
-      <h1 className="font-logo italic text-5xl text-sage">Rae Cartiae</h1>
-    </main>
+    <>
+      <PromoBanner message="New Ebook Out Now — Your Complete 4C Hair Care Guide ♡" />
+      <div className="relative w-full h-[50vh] md:h-[70vh] bg-surface">
+        <Image src="/images/placeholder-hero.svg" alt="Rae Cartiae — Natural Hair" fill className="object-cover" priority />
+      </div>
+      <section className="py-10 px-6 md:px-10">
+        <div className="text-center mb-6">
+          <h2 className="text-[13px] text-sage-light tracking-[4px] uppercase font-light">Featured</h2>
+          <div className="w-[30px] h-px bg-mustard mx-auto mt-2.5" />
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+          {featuredProducts.map((product) => (
+            <ProductCard key={product.id} product={product} />
+          ))}
+        </div>
+      </section>
+      <NewsletterSignup />
+    </>
   );
 }
