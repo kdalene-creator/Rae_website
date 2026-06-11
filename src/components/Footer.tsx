@@ -23,7 +23,7 @@ export default function Footer() {
           </span>
         ))}
       </div>
-      <p className="text-[10px] text-brand-gray-light font-light">&copy; 2026 Rae Cartiae &middot; Privacy Policy</p>
+      <p className="text-[10px] text-brand-gray-light font-light">&copy; 2026 Cartiae Rae &middot; Privacy Policy</p>
     </footer>
   );
 }

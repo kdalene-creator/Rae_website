@@ -14,7 +14,7 @@ export const ebook: Product = {
   id: "4c-hair-bible",
   name: "The 4C Hair Bible",
   description:
-    "Everything you need to know about 4C hair care — from daily routines and product selection to protective styling and growth tips. Written by Rae Cartiae from years of experience as a natural hair specialist.",
+    "Everything you need to know about 4C hair care — from daily routines and product selection to protective styling and growth tips. Written by Cartiae Rae from years of experience as a natural hair specialist.",
   price: 29.99,
   image: "/images/placeholder-ebook.svg",
   type: "ebook",

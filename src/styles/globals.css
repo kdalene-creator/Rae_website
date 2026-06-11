@@ -1,13 +1,13 @@
-@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@1,400&family=Inter:wght@300;400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@1,400;1,700&family=Inter:wght@300;400;500&display=swap');
 
 @import "tailwindcss";
 
 @theme {
-  --color-sage: #4A6741;
-  --color-sage-light: #8AAD7E;
-  --color-mustard: #D4A017;
-  --color-mustard-light: #F0D98C;
-  --color-surface: #f2f5f0;
+  --color-sage: #D4638A;
+  --color-sage-light: #E8A0B8;
+  --color-mustard: #E8B817;
+  --color-mustard-light: #FFF0B3;
+  --color-surface: #FFF5F7;
   --color-brand-black: #1a1a1a;
   --color-brand-gray: #666666;
   --color-brand-gray-light: #999999;
@@ -27,13 +27,13 @@
   }
 }
 
-/* Snipcart theme overrides to match Sage palette */
+/* Snipcart theme overrides to match Pink palette */
 .snipcart-modal__close-icon,
 .snipcart__icon--blue {
-  color: #4A6741 !important;
+  color: #D4638A !important;
 }
 
 .snipcart-cart-button,
 .snipcart-cart-button--highlight {
-  background-color: #4A6741 !important;
+  background-color: #D4638A !important;
 }

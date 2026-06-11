@@ -9,7 +9,7 @@ export default function HomePage() {
     <>
       <PromoBanner message="New Ebook Out Now — Your Complete 4C Hair Care Guide ♡" />
       <div className="flex justify-center bg-surface py-6">
-        <Image src="/images/hero.jpg?v=2" alt="Rae Cartiae — Natural Hair" width={400} height={500} className="object-contain max-h-[50vh]" priority unoptimized />
+        <Image src="/images/hero.jpg?v=2" alt="Cartiae Rae — Natural Hair" width={400} height={500} className="object-contain max-h-[50vh]" priority unoptimized />
       </div>
       <section className="py-10 px-6 md:px-10">
         <div className="text-center mb-6">
